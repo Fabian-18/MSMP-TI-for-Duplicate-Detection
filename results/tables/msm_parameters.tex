@@ -1,0 +1,20 @@
+\begin{table}
+\centering
+\caption{MSM parameters chosen on the train sets (mean over the bootstraps) for the settings of the summary table.}
+\label{tab:msm_parameters}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Method & Setting & (b, r) & $\alpha$ & $\beta$ & $\gamma$ & $\mu$ & $\epsilon$ & Train F1 \\
+\midrule
+MSMP-TI & $\approx$1\%, best F1 & (180, 4) & 0.56 & 0.00 & 0.79 & 0.47 & 0.60 & 0.458 \\
+MSMP-TI & $\approx$5\% & (360, 2) & 0.59 & 0.00 & 0.79 & 0.45 & 0.47 & 0.458 \\
+\midrule
+MSMP & $\approx$1\% & (90, 8) & 0.53 & 0.00 & 0.78 & 0.46 & 0.51 & 0.434 \\
+MSMP & $\approx$5\% & (120, 6) & 0.61 & 0.00 & 0.78 & 0.50 & 0.56 & 0.451 \\
+MSMP & $\approx$10\% & (144, 5) & 0.56 & 0.00 & 0.81 & 0.51 & 0.42 & 0.440 \\
+MSMP & best F1 & (180, 4) & 0.60 & 0.00 & 0.80 & 0.49 & 0.41 & 0.432 \\
+\midrule
+MSM, all pairs & all pairs & – & 0.60 & 0.00 & 0.81 & 0.49 & 0.41 & 0.423 \\
+\bottomrule
+\end{tabular}
+\end{table}

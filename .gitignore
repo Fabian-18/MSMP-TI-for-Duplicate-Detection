@@ -1,0 +1,19 @@
+# Ignore everything, then allow only what belongs in the repository.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/run_experiments.py
+!/src/
+!/data/
+!/results/
+
+# src: only the Python scripts
+/src/*
+!/src/*.py
+
+# results: only the final run (no earlier runs, no leftovers)
+/results/archive_*/
+/results/lsh_l_sweep_mean.csv
+/results/msm_run.log
+/results/logs/
