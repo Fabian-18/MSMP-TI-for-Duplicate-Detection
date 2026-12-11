@@ -19,16 +19,16 @@ pair completeness, F1\* and F1 against the fraction of comparisons).
 ```
 run_experiments.py              runs the experiments, writes CSVs to results/
 src/
-  load.py                       load the data; true duplicate pairs (modelID is used only here)
-  clean.py                      text normalisation (units, fractions, punctuation, shop names)
+  load.py                       load the data; true duplicate pairs
+  clean.py                      text normalisation 
   msmp_ti_representation.py     MSMP-TI sets: top-k title + top-l attribute TF-IDF terms
   msmp_representation.py        MSMP sets: model words of the raw titles
   minhash.py                    minhash signatures
   lsh.py                        LSH banding and candidate pairs
   msm.py                        MSM similarity and adapted single-linkage clustering
   evaluate.py                   bootstrap split, PQ, PC, F1*, precision, recall, F1
-  plots.py                      figures -> results/figures/
-  tables.py                     Markdown and LaTeX tables -> results/tables/
+  plots.py                      Make figures -> results/figures/
+  tables.py                     Construct tables -> results/tables/
 data/TVs-all-merged.json        the data set
 results/                        CSVs, figures, tables and logs of the final run
 ```

@@ -1,6 +1,6 @@
 """Load the TV data set and build the true duplicate pairs.
 
-The modelID is kept apart as the gold label and is never shown to the
+The modelID is kept apart for the true duplicates and is never shown to the
 method; the url is dropped.
 """
 

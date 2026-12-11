@@ -1,10 +1,8 @@
-"""Hand-written LSH banding on minhash signatures.
+"""LSH banding on minhash signatures.
 
 The n_hashes = b * r signature rows are split into b bands of r rows. Products
 with the same r values in a band share a bucket; two products that share a
-bucket in at least one band are a candidate pair. A pair with Jaccard
-similarity s becomes a candidate with probability 1 - (1 - s^r)^b, which
-rises steeply around the threshold t = (1/b)^(1/r).
+bucket in at least one band are a candidate pair. 
 """
 
 from collections import defaultdict

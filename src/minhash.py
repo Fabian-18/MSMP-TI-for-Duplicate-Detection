@@ -1,9 +1,8 @@
-"""Hand-written minhash signatures.
+"""Minhash signatures
 
 Terms get integer ids x, and hash function i is h_i(x) = (a_i + b_i * x) mod p
 with p = 2^31 - 1 (prime) and random a_i, b_i >= 1. A signature entry is the
-minimum hash over the terms of a product; two signatures agree on a row with
-probability equal to the Jaccard similarity of the two sets.
+minimum hash over the terms of a product.
 """
 
 import numpy as np

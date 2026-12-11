@@ -6,8 +6,6 @@
 4. Remove shop names.
 5. Remove punctuation, except "." and ":" between digits (69.5inch, 16:9);
    hyphens and slashes inside a word are deleted (lc-90le -> lc90le).
-
-"in" is not mapped to "inch": in this data it mostly means "input".
 """
 
 import re
